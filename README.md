@@ -10,7 +10,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-*<Author Name(s)> · <Institution / Organisation> · December 2026*
+
 
 </div>
 
@@ -1181,6 +1181,6 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 
 **NutriAI** · Nutrition science, made for Indian kitchens 🇮🇳
 
-© 2026 <Author Name> · MIT License
+
 
 </div>
